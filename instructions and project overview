@@ -1,0 +1,25 @@
+# Early Diabetes Detection  
+This repository contains my capstone project on using supervised machine learning to predict diabetes risk. The goal is to build awareness and support early detection through simple clinical features.  
+
+## Files in this Repository  
+- `diabetes_prediction_py.ipynb` — Main notebook with data preprocessing, model training (Logistic Regression and Decision Tree), evaluation, and visualizations.  
+- `requirements.txt` — Python dependencies used in this project.  
+
+## How to Run  
+1. Clone or download this repository.  
+2. Install dependencies: `pip install -r requirements.txt`  
+3. Open the notebook: `jupyter notebook diabetes_prediction_py.ipynb` or upload it to Google Colab.  
+4. Run the notebook cells in order to reproduce preprocessing, model training, and evaluation.  
+
+## Data  
+This project uses the Pima Indians Diabetes Dataset (768 patient records, 8 health features + 1 outcome).  
+
+## Results  
+- Logistic Regression and Decision Tree models were tested.  
+- Glucose and BMI emerged as key predictors.  
+- Emphasis on recall helps identify more high-risk patients earlier.  
+
+## Future Work  
+- Explore clustering (KMeans) to uncover patient subgroups.  
+- Test additional models to improve accuracy.  
+- Expand the dataset with more records and features.  
